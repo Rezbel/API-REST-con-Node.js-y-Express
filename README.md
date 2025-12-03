@@ -9,7 +9,7 @@ Haz clic en "New Request".
 
 Selecciona el método correspondiente (GET, POST, PUT o DELETE).
 
-Coloca la URL de tu servidor (por ejemplo: http://localhost:3000/user).
+Coloca la URL de tu servidor http://localhost:3000/user.
 
 Si usas POST o PUT, ve a la pestaña Body -> JSON y escribe los datos.
 Presiona Send.
